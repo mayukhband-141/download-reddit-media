@@ -1,0 +1,17 @@
+﻿# downred - never commit credentials or downloaded media
+.downred/
+.reddit_dl/
+reddit_downloads/
+*/reddit_downloads/
+*_cookies.txt
+_cookies.txt
+*.part
+*.bak
+*.pyc
+__pycache__/
+.vscode/
+.idea/
+*.db
+queue.json
+sessions.json
+config.json
